@@ -8,7 +8,6 @@ using System.Collections.Generic;
 using System.Threading;
 using System.Threading.Tasks;
 
-/*[assembly: XamlCompilation (Xaml CompilationOptions.Compile)]*/
 namespace RD_AAOW
 	{
 	/// <summary>
