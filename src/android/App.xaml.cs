@@ -282,7 +282,7 @@ namespace RD_AAOW
 			// Поле подписи
 			entrySign = RDInterface.ApplyLabelSettings (logPage, "Sign", " ", RDLabelTypes.DefaultLeft);
 			entrySign.HorizontalTextAlignment = TextAlignment.Center;
-			entrySign.Margin = entrySign.Padding = new Thickness (6);
+			entrySign.Margin = /*entrySign.Padding =*/ new Thickness (6);
 
 			// Управление
 			centerButton = RDInterface.ApplyButtonSettings (logPage, "CenterButton", "Ещё!",
@@ -646,7 +646,10 @@ namespace RD_AAOW
 			entryHeader.Text = item.Header;
 			entryText.Text = item.Text;
 			entrySign.Text = item.Separator;
+			
 			entrySign.HorizontalOptions = item.SeparatorAlignment;
+			if (item.SeparatorAlignment == LayoutOptions.End)
+				entrySign.Text = "  " + entrySign.Text;
 			}
 
 		// Обновление формы кнопки журнала
